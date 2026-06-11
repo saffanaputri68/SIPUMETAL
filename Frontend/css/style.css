@@ -1,0 +1,436 @@
+/* ========================================= */
+/* TEMA PUTIH BERSIH KHAS TALLY & FONT MODERN */
+/* ========================================= */
+
+body {
+    background-color: #F3F4F6; /* Abu-abu sangat terang di luar form */
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #111827; /* Warna teks hitam gelap */
+    margin: 0;
+    padding: 0;
+}
+
+.main-content {
+    padding: 40px 20px;
+}
+
+/* ========================================= */
+/* BANNER & LOGO                             */
+/* ========================================= */
+
+.header-banner-img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 12px; 
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+.header-logo {
+    max-width: 80px;
+    height: auto;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+    color: #111827; /* Teks hitam */
+}
+.header-subtitle {
+    font-size: 1.2rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+.header-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+/* ========================================= */
+/* FORM CONTAINER (Kartu Putih)              */
+/* ========================================= */
+
+.form-container {
+    max-width: 700px;
+    margin: auto;
+    background-color: #FFFFFF; /* Latar belakang form putih */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); /* Bayangan halus */
+}
+
+.step-main-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #111827;
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+/* ========================================= */
+/* INPUT STYLE KHAS TALLY                    */
+/* ========================================= */
+
+.tally-label {
+    font-size: 0.9rem;
+    color: #374151;
+    margin-bottom: 5px;
+    display: block;
+    font-weight: 500;
+}
+
+.tally-input {
+    border: 1px solid #D1D5DB !important;
+    border-radius: 8px !important;
+    padding: 12px !important;
+    color: #111827 !important;
+    background-color: #F9FAFB !important; /* Putih sedikit abu */
+    font-size: 1.05rem;
+    transition: all 0.2s ease;
+}
+
+.tally-input:focus {
+    border-color: #4A3AFF !important; /* Border ungu/biru Tally saat diklik */
+    box-shadow: 0 0 0 3px rgba(74, 58, 255, 0.1) !important;
+    background-color: #FFFFFF !important;
+}
+
+.tally-input::placeholder {
+    color: #9CA3AF;
+}
+
+.form-select.tally-input {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='%23374151' stroke='%23374151' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+}
+
+.form-select.tally-input option {
+    background-color: white;
+    color: #111827;
+}
+
+/* ========================================= */
+/* VALIDASI: BORDER MERAH (ERROR)            */
+/* ========================================= */
+
+.input-error {
+    border: 2px solid #DC2626 !important; /* Merah terang saat error */
+    background-color: #FFFFFF !important;
+}
+
+.custom-file-upload.input-error .upload-placeholder {
+    border-color: #DC2626 !important;
+    color: #DC2626 !important;
+}
+
+/* ========================================= */
+/* PERSONNEL CARD (STEP 1 BARU)              */
+/* ========================================= */
+
+.personnel-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+    transition: box-shadow 0.3s;
+}
+
+.personnel-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.08);
+}
+
+.personnel-card .card-pj-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #111827; /* Hitam elegan */
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #4A3AFF; /* Aksen ungu bawah judul */
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+/* Tabel PNS di dalam Card */
+.pns-table-wrapper {
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.pns-table thead th {
+    background-color: #F9FAFB;
+    font-weight: 600;
+    color: #374151;
+    border-color: #E5E7EB;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.pns-table tbody td {
+    vertical-align: middle;
+    padding: 0.4rem 0.4rem !important;
+    border-color: #E5E7EB;
+}
+
+.pns-table .form-control-sm, .pns-table .form-select-sm {
+    border-radius: 6px !important;
+    font-size: 0.85rem;
+    padding: 0.35rem 0.5rem;
+    border: 1px solid #D1D5DB !important;
+}
+
+/* File Upload Mini di Dalam Tabel */
+.table-file-upload {
+    margin-top: 0;
+}
+.table-file-upload .upload-content-new {
+    padding: 8px 5px;
+    border-style: dashed;
+    border-width: 1.5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.table-file-upload .upload-text-main {
+    font-size: 0.8rem;
+    margin-top: 0;
+}
+.table-file-upload .upload-text-sub {
+    font-size: 0.7rem;
+    margin-top: 0;
+}
+
+/* ========================================= */
+/* CUSTOM UPLOAD FILE                        */
+/* ========================================= */
+
+.custom-file-upload {
+    position: relative;
+    overflow: hidden;
+    margin-top: 5px;
+}
+.custom-file-upload input[type="file"] {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 2;
+}
+.upload-placeholder {
+    border: 2px dashed #D1D5DB;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    color: #6B7280;
+    background-color: #F9FAFB;
+    transition: 0.3s;
+}
+.custom-file-upload:hover .upload-placeholder {
+    border-color: #4A3AFF;
+    color: #4A3AFF;
+    background-color: #FFFFFF;
+}
+
+.custom-file-upload-new {
+    position: relative;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.custom-file-upload-new input[type="file"] {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    opacity: 0; /* Sembunyikan tombol asli */
+    cursor: pointer;
+    z-index: 2;
+}
+
+.upload-content-new {
+    border: 2px dashed #D1D5DB;
+    border-radius: 8px;
+    padding: 30px 20px;
+    text-align: center;
+    background-color: #F9FAFB;
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.custom-file-upload-new:hover .upload-content-new {
+    border-color: #4A3AFF;
+    background-color: #FFFFFF;
+}
+
+.custom-file-upload-new.input-error .upload-content-new {
+    border-color: #DC2626 !important;
+    background-color: #FEF2F2;
+}
+
+.upload-text-main {
+    color: #4B5563;
+    font-weight: 500;
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+.upload-text-sub {
+    color: #9CA3AF;
+    font-size: 0.8rem;
+    margin-top: 5px;
+}
+
+.custom-invalid-feedback {
+    color: #DC2626;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+/* ========================================= */
+/* TOMBOL NAVIGASI (NEXT & BACK)             */
+/* ========================================= */
+
+.tally-submit-btn {
+    background-color: #111827; /* Hitam pekat */
+    color: #FFFFFF;
+    padding: 14px 40px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: background-color 0.2s;
+}
+.tally-submit-btn:hover {
+    background-color: #374151; /* Abu sangat gelap saat hover */
+    color: #FFFFFF;
+}
+
+.tally-submit-btn:disabled {
+    background-color: #9CA3AF !important; /* Abu-abu saat disabled */
+    cursor: not-allowed;
+}
+
+.tally-back-btn {
+    background-color: transparent;
+    color: #374151;
+    padding: 14px 40px;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.2s;
+}
+.tally-back-btn:hover {
+    background-color: #F3F4F6;
+    color: #111827;
+}
+
+/* ========================================= */
+/* TABEL STEP 2 (SUML)                       */
+/* ========================================= */
+
+.section-title {
+    font-weight: 700;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #111827;
+    padding-bottom: 5px;
+}
+
+@media (min-width: 1200px) {
+    .form-container {
+        max-width: 1400px !important; 
+    }
+}
+
+.custom-uml-table th, .custom-uml-table td {
+    vertical-align: middle;
+    padding: 0.6rem 0.5rem !important;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.custom-uml-table th {
+    white-space: nowrap; 
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+.custom-uml-table .form-control, 
+.custom-uml-table .form-select {
+    font-size: 0.82rem;
+    padding: 0.35rem 0.5rem;
+    min-width: 90px; 
+}
+
+.custom-uml-table .row-num, 
+.custom-uml-table td:last-child, 
+.custom-uml-table th:last-child {
+    width: 40px !important;
+    text-align: center;
+}
+
+.custom-uml-table td:nth-child(2) {
+    text-align: left;
+    min-width: 200px;
+}
+
+/* Panah Dropdown Tipis Kustom */
+.form-select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23555' d='M6 8.8L1.4 4.2l.7-.7L6 7.4l3.9-3.9.7.7z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 12px 12px;
+    padding-right: 2rem;
+}
+
+/* ========================================= */
+/* ANIMASI                                   */
+/* ========================================= */
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* ========================================= */
+/* FIX: TABEL PNS OVERLAY & TANGGAL          */
+/* ========================================= */
+
+/* Pastikan setiap kolom tabel PNS tidak saling menimpa */
+.pns-table td {
+    position: relative;
+    z-index: 0;
+}
+
+/* Fix khusus kotak upload di dalam tabel agar tidak membesar seenaknya */
+.table-file-upload {
+    margin-top: 0;
+    max-width: 180px; /* Batasi lebar kotak upload */
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Perbaikan visual tombol NEXT saat DISABLED vs AKTIF */
+.tally-submit-btn:disabled {
+    background-color: #9CA3AF !important; /* Abu-abu */
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.tally-submit-btn:not(:disabled) {
+    background-color: #111827 !important; /* Hitam pekat saat sudah valid */
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+.tally-submit-btn:not(:disabled):hover {
+    background-color: #374151 !important; /* Abu gelap saat hover */
+}
